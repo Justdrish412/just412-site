@@ -1,103 +1,27 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="robots" content="noindex, nofollow, noarchive">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Just412 — Rooted in the Burgh. Built by Grace. Merchandise and creative work with faith at its center and a heart for those the world too often overlooks.">
-    <meta name="theme-color" content="#171916">
-    <title>Just412 | Rooted in the Burgh. Built by Grace.</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="preload" href="assets/fonts/anton-latin.woff" as="font" type="font/woff" crossorigin>
-    <link rel="preload" href="assets/fonts/dm-sans-latin.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=product-white-4">
-    <style>
-      .coming-soon-panel { display: grid; place-items: center; min-width: 0; min-height: 220px; padding: 32px 20px; background: #fff; border: 1px solid var(--line); text-align: center; }
-      .coming-soon-title { margin: 0; font-family: var(--display); font-size: clamp(38px, 6vw, 66px); font-weight: 400; line-height: 1.15; color: var(--ink); }
-      /* Keep campaign photos fitted while cached stylesheets refresh. */
-      .courtney-feature > img { display: block; width: 100%; max-width: 100%; height: auto; }
-      @media (max-width: 760px) {
-        .campaign-hero .campaign-photos { position: relative; inset: auto; width: 100%; }
-        .campaign-hero .campaign-photos .campaign-justin { position: relative; right: auto; display: block; width: 100%; max-width: 100%; height: auto; margin: 0; }
-      }
-    </style>
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="announcement"><span>Rooted in the Burgh.</span><span class="announcement-cross" aria-hidden="true">+</span><span>Built by Grace.</span></div>
-
-    <header class="site-header">
-      <div class="header-inner wrap">
-        <a class="brand" href="#home" aria-label="Just412 home"><span class="logo-crop"><img src="assets/just412-logo.png" alt="Just412" width="1599" height="984"></span></a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
-        <nav id="navigation" aria-label="Main navigation">
-          <a href="#collection">The collection</a>
-          <a href="about.html">About us</a>
-          <a href="#studio">The creative side</a>
-        </nav>
-        <a class="header-shop" data-store-link href="https://just412-shop.fourthwall.com/">Shop Just412 Store <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-      </div>
-    </header>
-
-    <main id="main" tabindex="-1">
-      <section class="hero campaign-hero" id="home" aria-labelledby="hero-title">
-        <div class="campaign-photos">
-          <img class="campaign-justin" src="assets/just412-justin-campaign.jpg" alt="Justin wearing the cream Still Becoming hoodie with gold embroidery" width="960" height="1280" fetchpriority="high">
-        </div>
-        <div class="hero-shade" aria-hidden="true"></div>
-        <div class="hero-content wrap">
-          <div class="hero-copy">
-            <p class="eyebrow hero-eyebrow"><span class="small-cross" aria-hidden="true"></span> Just412 / Apparel &amp; art</p>
-            <h1 id="hero-title">Rooted in the Burgh.<br><span>Built by Grace.</span></h1>
-            <p class="hero-description">Merchandise and creative work with Pittsburgh in its roots, faith at its center, and a heart for those the world too often overlooks.</p>
-            <div class="hero-actions">
-              <a class="button button-gold" data-store-link href="https://just412-shop.fourthwall.com/">Shop Just412 Store <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-              <a class="hero-story-link" href="about.html">The story behind Just412 <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-            </div>
-          </div>
-          <div class="hero-bottom"><a href="#collection">Explore the collection <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a><span>Pittsburgh, Pennsylvania / The 412</span></div>
-        </div>
-      </section>
-
-      <div class="values-strip" aria-label="The values behind Just412">
-        <div class="values-inner wrap">
-          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 9h14"/></svg> Faith</span>
-          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 18 4M6 4h12v12"/></svg> Grace</span>
-          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 9-9 9-9-9Z"/></svg> Pittsburgh roots</span>
-          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5c-3-3-6-1-8 1-2-2-5-4-8-1-5 5 4 11 8 15 4-4 13-10 8-15Z"/></svg> Belonging</span>
-        </div>
-      </div>
-
-      <section class="collection-section section-pad wrap" id="collection" aria-labelledby="collection-title">
-        <div class="section-heading">
-          <div><p class="eyebrow">01 / The collection</p><h2 id="collection-title">APPAREL.</h2></div>
-        </div>
-        <div class="coming-soon-panel" id="shop-status"><p class="coming-soon-title">Coming soon.</p></div>
-      </section>
-
-      <figure class="courtney-feature" style="width: 100%; max-width: 100%; margin: 0;">
-        <img src="assets/just412-courtney-campaign.jpg" alt="Courtney wearing a green Just412 hoodie beside a campfire" width="1280" height="720" loading="lazy" style="display: block; width: 100%; max-width: 100%; height: auto;">
-        <figcaption class="wrap"><span>Courtney / The people behind Just412</span><a class="text-link" href="about.html#our-family">Meet our family <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></figcaption>
-      </figure>
-
-      <section class="studio-section section-pad wrap" id="studio" aria-labelledby="studio-title">
-        <div class="studio-copy">
-          <p class="eyebrow">02 / The creative side</p>
-          <h2 id="studio-title">ART &amp;<br>CREATIVE WORK.</h2>
-          <p>Artwork and creative work shaped by faith, grace, and Pittsburgh roots.</p>
-        </div>
-        <div class="coming-soon-panel"><p class="coming-soon-title">Coming soon.</p></div>
-      </section>
-
-      <section class="closing-section" aria-labelledby="closing-title">
-        <div class="closing-inner wrap"><div><p class="eyebrow">Shop Just412</p><h2 id="closing-title">WEAR THE REMINDER.<br>LIVE THE <span>STORY.</span></h2></div><div class="closing-action"><p>New merchandise and artwork are coming soon.</p><a class="button button-gold" data-store-link href="https://just412-shop.fourthwall.com/">Shop Just412 Store <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-main wrap"><a class="brand footer-brand" href="#home" aria-label="Just412 home"><span class="logo-crop"><img src="assets/just412-logo.png" alt="Just412" width="1599" height="984" loading="lazy"></span></a><p>Rooted in the Burgh.<br>Built by Grace.</p><nav aria-label="Footer navigation"><a data-store-link href="https://just412-shop.fourthwall.com/">Shop</a><a href="about.html">About us</a><a href="#studio">Creative work</a></nav><a class="back-to-top" href="#home">Back to top <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
-      <div class="footer-bottom wrap"><p>© <span id="year">2026</span> Just412™. All rights reserved.</p><p>Pittsburgh, Pennsylvania</p><span>Merchandise / Art / Creative work</span></div>
-    </footer>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#171916">
+  <title>Just412 | Coming soon</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 32px 20px; background: #171916; color: #f6f3eb; font-family: Arial, sans-serif; text-align: center; }
+    main { width: min(100%, 580px); padding: 48px 24px; border: 1px solid #ebbf4b55; }
+    .brand { margin: 0 0 28px; color: #ebbf4b; font-size: 24px; font-weight: 700; letter-spacing: 1px; }
+    h1 { margin: 0 0 20px; font-size: clamp(40px, 9vw, 68px); line-height: 1.1; }
+    .message { margin: 0; color: #dedbce; font-size: 18px; line-height: 1.7; }
+    footer { margin-top: 44px; color: #b8b8aa; font-size: 12px; line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">Just412™</p>
+    <h1>Coming soon.</h1>
+    <p class="message">We’re getting ready for launch.<br>Check back soon.</p>
+    <footer>© 2026 Just412™. All rights reserved.</footer>
+  </main>
+</body>
 </html>
