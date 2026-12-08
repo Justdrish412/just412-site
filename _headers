@@ -1,0 +1,19 @@
+# Pages preview hostnames must not compete with the custom domain in search.
+https://just412-site.pages.dev/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+https://:branch.just412-site.pages.dev/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+/about-preview*
+  X-Robots-Tag: noindex, nofollow, noarchive
+/just412-preview*
+  X-Robots-Tag: noindex, nofollow, noarchive
+/film-preview*
+  X-Robots-Tag: noindex, nofollow, noarchive
+/docs/*
+  X-Robots-Tag: noindex
+/scripts/*
+  X-Robots-Tag: noindex
+/tests/*
+  X-Robots-Tag: noindex
+/README.md
+  X-Robots-Tag: noindex

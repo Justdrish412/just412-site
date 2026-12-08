@@ -489,3 +489,20 @@ h1 span { color: var(--gold-light); }
   .footer-support { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; }
   .footer-support a { min-width: 0; }
 }
+
+/* Search-friendly brand answers and collection guides use the existing palette and type. */
+.collection-guide-link, .brand-answers a, .guide-copy a:not(.button), .brand-story-copy p a { text-decoration: underline; text-underline-offset: .2em; }
+.brand-questions { border-top: 1px solid var(--line); }
+.brand-questions h2 { margin-bottom: 2rem; font-size: clamp(38px, 5vw, 64px); }
+.brand-answers { max-width: 850px; }
+.brand-answers details { border-top: 1px solid var(--line); }
+.brand-answers details:last-child { border-bottom: 1px solid var(--line); }
+.brand-answers summary { min-height: 48px; padding: 1.25rem 0; font-size: 1.125rem; font-weight: 650; cursor: pointer; }
+.brand-answers p { margin: 0 0 1.5rem; font-size: 1.125rem; line-height: 1.8; }
+.collection-guide h1 { font-size: clamp(48px, 7vw, 96px); line-height: 1.05; }
+.guide-intro { margin-block: 1.5rem 3rem; font-size: var(--reading-size); line-height: var(--reading-leading); }
+.guide-copy { max-width: 780px; }
+.guide-copy h2 { margin-top: 2.5rem; font-size: clamp(30px, 4vw, 44px); line-height: 1.2; }
+.guide-copy p, .guide-products { font-size: 1.125rem; line-height: 1.8; }
+.guide-products { padding-left: 1.25rem; }
+.guide-products a { display: block; min-height: 44px; padding-block: .4rem; }

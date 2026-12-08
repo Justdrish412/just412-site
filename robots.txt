@@ -1,2 +1,35 @@
+# Search access is separate from AI training permission.
+# Retain the previous default deny for unlisted crawlers.
 User-agent: *
 Disallow: /
+
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
+User-agent: Applebot-Extended
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: facebookexternalhit
+User-agent: Twitterbot
+User-agent: LinkedInBot
+Allow: /
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /tests/
+Disallow: /assets/film-sources/
+
+Sitemap: https://just412.com/sitemap.xml
