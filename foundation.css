@@ -57,3 +57,6 @@
   .foundation-drop .button { transition: none; }
   .drop-view-image { transition: none; }
 }
+
+/* Keep starting prices visible while excluding them from Google text snippets. */
+.drop-price > span[data-nosnippet] { font-size: inherit; font-weight: inherit; }

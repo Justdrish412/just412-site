@@ -1,0 +1,19 @@
+# Consolidate old page aliases. Host redirects require a Cloudflare zone rule.
+/index.html / 301
+/index / 301
+/about.html /about 301
+/about/ /about 301
+/still-becoming.html /still-becoming 301
+/still-becoming/ /still-becoming 301
+/im-steel-here.html /im-steel-here 301
+/im-steel-here/ /im-steel-here 301
+/about-preview.html /about 301
+/about-preview /about 301
+/just412-preview.html / 301
+/just412-preview / 301
+/film-preview.html / 301
+/film-preview / 301
+/assets/just412-justin-campaign.jpg /assets/optimized/just412-justin-campaign-960.webp 301
+/assets/just412-courtney-campaign.jpg /assets/optimized/just412-courtney-campaign-1280.webp 301
+/assets/pittsburgh-bridge.png /assets/optimized/pittsburgh-bridge-1774.webp 301
+/assets/drish-family.jpg /assets/optimized/drish-family-990.webp 301
