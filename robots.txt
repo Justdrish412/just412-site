@@ -16,6 +16,8 @@ Disallow: /
 
 User-agent: Googlebot
 User-agent: Googlebot-Image
+User-agent: Google-InspectionTool
+User-agent: Google-Site-Verification
 User-agent: bingbot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User

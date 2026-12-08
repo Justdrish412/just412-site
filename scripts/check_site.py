@@ -71,7 +71,7 @@ def check():
         for script in p.schemas:
             require('example.com' not in json.dumps(script),f'{filename}: placeholder schema')
     robot=RobotFileParser();robot.parse((ROOT/'robots.txt').read_text().splitlines())
-    for agent in ['Googlebot','Googlebot-Image','bingbot','OAI-SearchBot','ChatGPT-User','PerplexityBot','Claude-SearchBot','facebookexternalhit','Twitterbot']:
+    for agent in ['Googlebot','Googlebot-Image','Google-InspectionTool','Google-Site-Verification','bingbot','OAI-SearchBot','ChatGPT-User','PerplexityBot','Claude-SearchBot','facebookexternalhit','Twitterbot']:
         for path in PAGES.values():require(robot.can_fetch(agent,BASE+path),f'{agent} cannot fetch {path}')
     for agent in ['GPTBot','Google-Extended','Google-CloudVertexBot','Applebot-Extended','ClaudeBot','CCBot','Bytespider','meta-externalagent','FacebookBot','unknown-training-bot']:
         require(not robot.can_fetch(agent,BASE+'/'),f'{agent}: training default changed')
