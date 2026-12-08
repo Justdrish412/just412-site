@@ -27,7 +27,7 @@ The preview binds to `127.0.0.1:8765` on that computer and adds a noindex respon
 
 ## Deployment and maintenance
 
-The existing Cloudflare Pages production branch is **`just412-preview`**, despite its name. The SEO work is isolated on **`codex/seo-aeo-geo-audit`** and still needs production approval. Build with `python scripts/build_site.py` and serve `dist`. See [the deployment checklist](docs/deployment-checklist.md).
+The existing Cloudflare Pages production branch is **`just412-preview`**, despite its name. The maintained source and checks are on **`codex/seo-aeo-geo-audit`**. Build with `python scripts/build_site.py`. The approved static contents of `dist` are published at the root of production branch `just412-preview`, preserving the existing buildless Cloudflare deployment settings. Do not point that publication branch at a `dist` output directory; it contains the compiled files at its root. See [the deployment checklist](docs/deployment-checklist.md).
 
 Homepage starting prices are not a live feed. Recheck Fourthwall and update the site whenever prices, sizes, photos, or visibility change. The guides do not repeat prices or availability; no Product/Offer schema duplicates Fourthwall’s transactional data.
 

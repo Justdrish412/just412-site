@@ -2,7 +2,7 @@ name: Public site checks
 on:
   pull_request:
   push:
-    branches: [just412-preview]
+    branches: [codex/seo-aeo-geo-audit]
   workflow_dispatch:
 permissions:
   contents: read

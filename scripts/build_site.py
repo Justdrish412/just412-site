@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 import re,shutil
 ROOT=Path(__file__).resolve().parents[1]
 DEST=ROOT/'dist'
-ENTRY=['index.html','about.html','still-becoming.html','im-steel-here.html','404.html','robots.txt','sitemap.xml','_headers','_redirects','assets/fonts/anton-OFL.txt','assets/fonts/dm-sans-OFL.txt','assets/fonts/SOURCES.md']
+ENTRY=['.nojekyll','index.html','about.html','still-becoming.html','im-steel-here.html','404.html','robots.txt','sitemap.xml','_headers','_redirects','assets/fonts/anton-OFL.txt','assets/fonts/dm-sans-OFL.txt','assets/fonts/SOURCES.md']
 class Refs(HTMLParser):
     def __init__(self,s):
         super().__init__();self.refs=set();self.feed(s)

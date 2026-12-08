@@ -1,13 +1,13 @@
 # Deployment and account handoff
 
-This prepares an approved deployment; it does not authorize publishing.
+The owner authorized the rollout on December 8, 2026. This checklist also describes future releases, which need their own task authorization.
 
 ## Release
 
 1. Review the updated introduction, About mission bridge copy, four brand questions, and two collection guides. Approved testimony, logo, navigation, art Coming Soon section, and checkout remain intact.
-2. Fetch `Justdrish412/just412-site`; confirm the latest **production** branch, `just412-preview`. Merge/rebase the reviewed SEO branch if necessary; do not force-push.
+2. Fetch `Justdrish412/just412-site`; confirm the latest production branch `just412-preview` and maintained source branch `codex/seo-aeo-geo-audit`. Build from source. Publication commits contain the exact built files at the production branch root; preserve the previous publication commit as parent and do not force-push.
 3. Run `python scripts/check_site.py` and `python scripts/build_site.py`. Inspect `dist`, which excludes old prototypes and repository notes.
-4. In existing Cloudflare Pages project `just412-site`, use build command `python scripts/build_site.py` and output directory `dist`. Coordinate settings and the approved commit: do not trigger a build of an older revision that lacks the build script. Inspect the dashboard’s behavior before saving. Preserve domains, DNS, account secrets, security, and AI-training settings.
+4. Preserve the existing Cloudflare Pages project `just412-site` and its buildless root publication settings. Publish only the tested `dist` contents at the root of `just412-preview`. Keep development files on the source branch. No dashboard build-setting or DNS change is needed for this release. A future change to a source-build pipeline must be separately coordinated and tested.
 5. Publish only after the owner approves the changes and deployment approach. No product prices, visibility, artwork, variants, or checkout are changed by this release.
 6. Confirm the resulting deployment references the approved commit. Logged out, require 200 responses and real page content at `/`, `/about`, `/still-becoming`, `/im-steel-here`, plus valid XML at `/sitemap.xml`. None of the public content responses should contain noindex/nofollow headers or meta tags, login pages, or bot challenges.
 7. Inspect live `/robots.txt`, including Cloudflare-injected directives. Confirm legitimate verified Googlebot, Bingbot, and OAI-SearchBot are not blocked in bot/security events. A spoofed user-agent test does not verify bot identity. Narrowly correct only a responsible blocking rule after review; do not turn off WAF, rate limits, training restrictions, or private access controls.
@@ -34,7 +34,7 @@ After checking HTTP status and XML, submit each sitemap in its own matching prop
 - Use Search Console/Bing for organic impressions, clicks, CTR, queries, and average position. Missing account data is not zero traffic.
 - Fourthwall reports Google Analytics is not connected. An owner-controlled free GA4 property is optional and requires authorization. If connecting across both domains, test attribution, cross-domain navigation, consent, checkout events, and duplicates before claiming a conversion funnel. No measurement ID or tracking script has been invented.
 - Fourthwall documents a public product feed at `https://just412-shop.fourthwall.com/.well-known/merchant-center/rss.xml`. An owner-controlled Merchant Center account can use it for eligible free listings. Verify its live XML, only intended Public products, currencies, current prices, shipping, and returns first. Do not create a stale duplicate feed or start ads. Fourthwall’s YouTube-managed Merchant Center is a separate mechanism; its absence does not prove the owner has no external account.
-- The staged GitHub Actions workflow runs static checks/builds on PRs and production-branch pushes. It has no schedule, secrets, publishing, or paid service. Weekly monitoring is an optional next step requiring an approved schedule and access.
+- The GitHub Actions workflow runs static checks/builds on PRs and source-branch pushes. It has no schedule, secrets, publishing, or paid service. Weekly monitoring is an optional next step requiring an approved schedule and access.
 
 ## Rollback
 
