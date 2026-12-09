@@ -4,7 +4,7 @@ The owner authorized the rollout on December 8, 2026. This checklist also descri
 
 ## Release
 
-1. Review the updated introduction, About mission bridge copy, four brand questions, and two collection guides. Approved testimony, logo, navigation, art Coming Soon section, and checkout remain intact.
+1. Review the updated introduction, About mission bridge copy, six brand questions, and two collection guides. Approved testimony, logo, navigation, art Coming Soon section, and checkout remain intact. See [AI search access](ai-search.md) for crawler and assistant distinctions.
 2. Fetch `Justdrish412/just412-site`; confirm the latest production branch `just412-preview` and maintained source branch `codex/seo-aeo-geo-audit`. Build from source. Publication commits contain the exact built files at the production branch root; preserve the previous publication commit as parent and do not force-push.
 3. Run `python scripts/check_site.py` and `python scripts/build_site.py`. Inspect `dist`, which excludes old prototypes and repository notes.
 4. Preserve the existing Cloudflare Pages project `just412-site` and its buildless root publication settings. Publish only the tested `dist` contents at the root of `just412-preview`. Keep development files on the source branch. No dashboard build-setting or DNS change is needed for this release. A future change to a source-build pipeline must be separately coordinated and tested.
@@ -23,8 +23,8 @@ The owner authorized the rollout on December 8, 2026. This checklist also descri
 
 After checking HTTP status and XML, submit each sitemap in its own matching property:
 
-- `https://just412.com/sitemap.xml`: generated here; not live until deployment. Contains only the four canonical brand pages.
-- `https://just412-shop.fourthwall.com/sitemap.xml`: Fourthwall’s documented location; its actual live response still needs checking here.
+- `https://just412.com/sitemap.xml`: deployed; contains only the four canonical brand pages. The owner reported Bing status Success on December 9.
+- `https://just412-shop.fourthwall.com/sitemap.xml`: the owner confirmed Google status Success and supplied a Bing Success screenshot with 13 discovered URLs, zero errors and warnings on December 9. The screenshot of the XML shows the six intended product URLs. These are owner-provided results, not independent workspace HTTP checks or proof that all pages are indexed.
 
 **Bing:** import verified Search Console properties when offered, or verify each site separately. `--bing TOKEN` stages the main site’s real `msvalidate.01` value; the store token belongs in Fourthwall header code. Submit both matching sitemaps and inspect crawl/index status. Improved Bing discovery does not guarantee DuckDuckGo’s snippet or timing.
 

@@ -54,7 +54,11 @@ def check():
         require({'Organization','Brand','WebSite'}<=types,f'{filename}: missing brand schema')
         require(not any(n.get('@type') in ['Product','Offer','AggregateRating','Review'] for n in graph),f'{filename}: unsupported commerce schema')
         brand=next(n for n in graph if n['@type']=='Brand')
+        organization=next(n for n in graph if n['@type']=='Organization')
         require(brand['slogan']=='Built By Grace.',f'{filename}: inconsistent brand')
+        require(brand.get('description')==organization['description'],f'{filename}: inconsistent brand description')
+        for site in [n for n in graph if n['@type']=='WebSite']:
+            require(site.get('about')=={'@id':BASE+'/#brand'} and site['publisher']=={'@id':BASE+'/#organization'},f'{filename}: inconsistent official website relationship')
         for tag,a in p.tags:
             for attr in (['href'] if tag in ['a','link'] else ['src'] if tag in ['img','script'] else []):
                 link=a.get(attr,'');url=urlsplit(link)
@@ -71,8 +75,10 @@ def check():
         for script in p.schemas:
             require('example.com' not in json.dumps(script),f'{filename}: placeholder schema')
     robot=RobotFileParser();robot.parse((ROOT/'robots.txt').read_text().splitlines())
-    for agent in ['Googlebot','Googlebot-Image','Google-InspectionTool','Google-Site-Verification','bingbot','OAI-SearchBot','ChatGPT-User','PerplexityBot','Claude-SearchBot','facebookexternalhit','Twitterbot']:
+    for agent in ['Googlebot','Googlebot-Image','Google-InspectionTool','Google-Site-Verification','bingbot','OAI-SearchBot','ChatGPT-User','PerplexityBot','Perplexity-User','Claude-SearchBot','Claude-User','DuckAssistBot','MistralAI-User','facebookexternalhit','Twitterbot']:
         for path in PAGES.values():require(robot.can_fetch(agent,BASE+path),f'{agent} cannot fetch {path}')
+        for path in ['/docs/deployment-checklist.md','/scripts/check_site.py','/tests/check.py','/assets/film-sources/source.mp4']:
+            require(not robot.can_fetch(agent,BASE+path),f'{agent}: private source path allowed: {path}')
     for agent in ['GPTBot','Google-Extended','Google-CloudVertexBot','Applebot-Extended','ClaudeBot','CCBot','Bytespider','meta-externalagent','FacebookBot','unknown-training-bot']:
         require(not robot.can_fetch(agent,BASE+'/'),f'{agent}: training default changed')
     sitemap=ET.parse(ROOT/'sitemap.xml');urls={e.text for e in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
