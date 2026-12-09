@@ -22,16 +22,20 @@ User-agent: bingbot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
 User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: PerplexityBot
+User-agent: Perplexity-User
 User-agent: DuckDuckBot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
 User-agent: Applebot
 User-agent: facebookexternalhit
 User-agent: Twitterbot
 User-agent: LinkedInBot
-Allow: /
 Disallow: /docs/
 Disallow: /scripts/
 Disallow: /tests/
 Disallow: /assets/film-sources/
+Allow: /
 
 Sitemap: https://just412.com/sitemap.xml
