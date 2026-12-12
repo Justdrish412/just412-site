@@ -11,6 +11,8 @@ document.querySelectorAll('[data-product-views]').forEach((viewer) => {
   const buttons = Array.from(viewer.querySelectorAll('[data-view-select]'));
   if (!frame || !photoLink || !controls || !images.has('front') || !images.has('back')) return;
 
+  const labels = {front: viewer.dataset.frontLabel || 'Front', back: viewer.dataset.backLabel || 'Back'};
+  const photoName = (view) => ['Front', 'Back'].includes(labels[view]) ? labels[view] + ' photo' : labels[view];
   let selectedView = 'front';
   let hovering = false;
 
@@ -25,7 +27,7 @@ document.querySelectorAll('[data-product-views]').forEach((viewer) => {
     frame.dataset.view = displayedView;
     frame.dataset.requestedView = requestedView;
     frame.setAttribute('aria-busy', String(pending));
-    label.textContent = displayedView === 'front' ? 'Front' : 'Back';
+    label.textContent = labels[displayedView];
 
     images.forEach((image, view) => {
       image.setAttribute('aria-hidden', String(view !== displayedView));
@@ -35,11 +37,11 @@ document.querySelectorAll('[data-product-views]').forEach((viewer) => {
     errorMessage.hidden = !(displayedImage.complete && displayedImage.naturalWidth === 0);
 
     let message = '';
-    if (requestedView === 'back' && pending) message = 'Loading back photo…';
+    if (requestedView === 'back' && pending) message = `Loading ${photoName('back').toLowerCase()}…`;
     if (requestedView === 'back' && failed) {
       message = displayedImage.naturalWidth > 0
-        ? 'Back photo unavailable. Showing the front.'
-        : 'Back photo unavailable. View product photos in the Just412 Store.';
+        ? `${photoName('back')} unavailable. Showing ${photoName('front').toLowerCase()}.`
+        : `${photoName('back')} unavailable. View product photos in the Just412 Store.`;
     }
     feedback.textContent = message;
     feedback.hidden = !message;

@@ -60,3 +60,7 @@
 
 /* Keep starting prices visible while excluding them from Google text snippets. */
 .drop-price > span[data-nosnippet] { font-size: inherit; font-weight: inherit; }
+
+/* Numbered current photos for private review. */
+.new-release-card .drop-photo-grid figure { margin: 0; }
+.new-release-card .drop-photo-grid figcaption { padding-block: .3rem; font-size: .8rem; }
